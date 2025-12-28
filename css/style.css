@@ -1,0 +1,25 @@
+h1 {
+  font-size: 30px;
+  background: green;
+  color: aliceblue;
+}
+.accent {
+  color: red;
+  font-style: italic;
+}
+span {
+  background-color: aquamarine;
+}
+ol {
+  background-color: blueviolet;
+  color: antiquewhite;
+  font-size: large;
+  font-style: oblique;
+}
+section {
+  color: blueviolet;
+}
+em {
+  color: blue;
+  font-size: larger;
+}
